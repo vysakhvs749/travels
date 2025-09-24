@@ -1,0 +1,2876 @@
+
+<!DOCTYPE html>
+<html lang="zxx" dir="ltr">
+<head>
+    <script>
+        const setTheme = (theme) => {
+            theme ??= localStorage.theme || "light";
+            document.documentElement.dataset.theme = theme;
+            localStorage.theme = theme;
+        };
+        setTheme();
+    </script>
+    <meta logo="assets/images/logo/logo.png">
+    <meta white-logo="assets/images/logo/logo-white.png">
+
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Travel - Multipurpose travel and tour booking.These template is suitable for  travel agency , tour, travel website , tour operator , tourism , booking  trip or adventure website. ">
+    <meta name="keywords" content="travel, trip booking,tour, hotel, tour guide, tourism, blog, flight, travel agency, tourism agency, accommodation, tour website">
+    <meta name="author" content="BharathiTech">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Multipurpose travel and tour booking">
+    <meta property="og:site_name" content="Travel">
+    <meta property="og:url" content="https://bharathitech.com">
+    <meta property="og:image" content="https://bharathitech.com/images/selfie.jpg">
+    <meta property="og:description" content="Multipurpose travel and tour booking, multipurpose template">
+    <meta name="twitter:title" content="Multipurpose travel and tour booking">
+    <meta name="twitter:description" content="Multipurpose travel and tour booking, multipurpose template">
+    <meta name="twitter:image" content="https://twitter.com/bharathitech/photo">
+    <meta name="twitter:card" content="summary">
+    <!-- Google site verification -->
+    <meta name="google-site-verification" content="...">
+    <meta name="facebook-domain-verification" content="...">
+    <meta name="csrf-token" content="...">
+    <meta name="currency" content="₹">
+    <!-- Title -->
+    <title>Multipurpose travel and tour booking </title>
+    <link rel="icon" type="image/x-icon" sizes="20x20" href="assets/images/icon/favicon.png">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap-5.3.0.min.css">
+    <!-- Fonts & icon -->
+    <link rel="stylesheet" type="text/css" href="assets/css/remixicon.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/fonts-icon.css">
+    <!-- Plugin -->
+    <link rel="stylesheet" type="text/css" href="assets/css/plugin.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/main-style.css">
+    <!-- RTL CSS::When Need RTL Uncomments File -->
+    <!-- <link rel="stylesheet" type="text/css" href="assets/css/rtl.css"> -->
+</head>
+<body>
+    <header class="header-area-three">
+        <div class="main-header">
+            <!-- Header Top -->
+            <div class="header-top">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="top-menu-wrapper d-flex align-items-center justify-content-between">
+                                <div class="top-header-right">
+                                    <div class="contact-section">
+                                        <div class="circle-primary-sm">
+                                            <i class="ri-phone-line"></i>
+                                        </div>
+                                        <div class="info">
+                                            <p class="pera">Call Anytime</p>
+                                            <h4 class="title">
+                                                <a href="javascript:void(0)">00 (888) +123456</a>
+                                            </h4>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Top Left Side -->
+                                <!-- Logo-->
+                                <div class="logo">
+                                    <a href=""><img src="assets/images/logo/logo.png" alt="logo" class="changeLogo"></a>
+                                </div>
+                                <div class="header-right-three pl-15 d-none d-lg-flex">
+                                    <div class="lang">
+                                        <i class="ri-global-line"></i>
+                                        <p class="pera">English</p>
+                                    </div>
+                                    <div class="divider gradient-divider"></div>
+                                    <div class="d-flex gap-20 align-items-center">
+                                       
+                                        <div class="sign-btn">
+                                            <a href="" class="btn-secondary-sm radius-30">Sign Up</a>
+                                        </div>
+                                        <!-- Theme Mode -->
+                                        <button class="ToggleThemeButton change-theme-mode m-0 p-0 border-0">
+                                            <i class="ri-sun-line"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Mobile Device Search & Theme Mode -->
+                                <div class="search-header-position d-block d-lg-none">
+                                    <div class="d-flex gap-15">
+                                        <div class="search-bar">
+                                            <a href="javascript:void(0)" class="rounded-btn">
+                                                <i  class="ri-search-line"></i>
+                                            </a>
+                                        </div>
+                                        <!-- Theme Mode -->
+                                        <button class="ToggleThemeButton change-theme-mode m-0 p-0 border-0">
+                                            <i class="ri-sun-line"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- / Mobile Device Search & Theme Mode-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Header Bottom -->
+            <div class="header-bottom header-sticky">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="menu-wrapper">
+                                <!-- Main-menu for desktop -->
+                                <div class="main-menu d-none d-lg-block">
+                                    <nav>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <ul class="listing" id="navigation">
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)"
+                                                        class="single link-active">Home</i></a>
+                                                             <!-- <a href="javascript:void(0)"
+                                                        class="single link-active">Home <i
+                                                            class="ri-arrow-down-s-line"></i></a> -->
+                                                            
+                                                    <!-- <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Home 01</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Home 02</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Home 03</a>
+                                                        </li>
+                                                    </ul> -->
+                                                </li>
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)" class="single">
+                                                        Tours <i class="ri-arrow-down-s-line"></i>
+                                                    </a>
+                                                    <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Tour Category Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Tour Top Filter Category</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Tour destination</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Details With Gallery</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Details With slider</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Cart Tour Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Payment Tour Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Finish Tour Booking</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)" class="single">
+                                                        Hotels <i class="ri-arrow-down-s-line"></i>
+                                                    </a>
+                                                    <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="" class="single">hotel Category Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">hotel Top Filter Category</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Details With slider</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Cart hotel Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Payment hotel Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Finish hotel Booking</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">View Invoice</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)" class="single">
+                                                        Transports <i class="ri-arrow-down-s-line"></i>
+                                                    </a>
+                                                    <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="" class="single">transports Category Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Top Filter Category</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Details With slider</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Cart transports Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Payment transports Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Finish transports Booking</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">View Invoice</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)" class="single">
+                                                        Restaurants <i class="ri-arrow-down-s-line"></i>
+                                                    </a>
+                                                    <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="" class="single">restaurant Category Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Top Filter Category</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Details With slider</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Cart restaurant Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Payment restaurant Page</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Finish restaurant Booking</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">View Invoice</a>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="single-list">
+                                                    <a href="javascript:void(0)" class="single">
+                                                        Pages <i class="ri-arrow-down-s-line"></i>
+                                                    </a>
+                                                    <ul class="submenu">
+                                                        <li class="single-list">
+                                                            <a href="#" class="single"> Dashboard<i class="ri-arrow-right-s-line"></i></a>
+                                                            <ul class="submenu">
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Dashboard</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Tour Booking</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Hotel Booking</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Payout Setting</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Support Ticket</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Profile Setting</a>
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="javascript:void(0)" class="single">
+                                                                Error Page<i class="ri-arrow-right-s-line"></i></a>
+                                                            <ul class="submenu">
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">400 page</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">404 page</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">408 page</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">500 page</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">503 page</a>
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="javascript:void(0)" class="single">Login<i
+                                                                    class="ri-arrow-right-s-line"></i></a>
+                                                            <ul class="submenu">
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Login</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href=""
+                                                                        class="single">Registration</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">Forgot
+                                                                        Password</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href=""
+                                                                        class="single">Verification</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">New
+                                                                        Password</a>
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">About</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Tourist Guid</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Tourist Guid Details</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">News</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">Contact</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="" class="single">News
+                                                                Details</a>
+                                                        </li>
+                                                        <li class="single-list">
+                                                            <a href="#" class="single"> Others<i class="ri-arrow-right-s-line"></i></a>
+                                                            <ul class="submenu">
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">FAQs</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">privacy policy</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">terms-condition</a>
+                                                                </li>
+                                                                <li class="single-list">
+                                                                    <a href="" class="single">cart</a>
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                    </ul>
+                                                </li>
+                                                <li class="d-block d-lg-none">
+                                                    <div class="header-right-three pl-15 mt-10">
+                                                        <div class="sign-btn">
+                                                            <a href="" class="btn-secondary-sm m-0">Sign In</a>
+                                                        </div>
+                                                        <div class="d-flex align-items-center gap-12">
+                                                            <div class="lang">
+                                                                <i class="ri-global-line"></i>
+                                                                <p class="pera">English</p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                            <!-- search box -->
+                                            <div class="search-box search-bar d-none d-lg-block">
+                                                <div class="header-search">
+                                                    <span class="pera">Search</span>
+                                                    <div class="search-icon">
+                                                        <i class="ri-search-line"></i>
+                                                    </div>
+                                                    <!-- <kbd class="light-text">
+                                                        <abbr title="Ctrl">Ctrl +</abbr> k
+                                                    </kbd> -->
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+                                </div>
+                            </div>
+                            <!-- Mobile Menu -->
+                            <div class="div">
+                                <div class="mobile_menu d-block d-lg-none"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Search box -->
+      
+        <!-- / End-Search -->
+    </header>
+    <main>
+        <!-- Hero area S t a r t-->
+        <section class="hero-padding-for-three video-overlay position-relative">
+            <!-- Video -->
+            <div class="hero-bg-video">
+                <video class="hero-slider-video video-cover" 
+                    poster="assets/images/hero/hero-three-banner.png" loop autoplay muted>
+                    <source src="assets/images/videos/travel1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="container">
+                <div class="row align-items-center justify-content-between g-4">
+                    <div class="col-xl-12">
+                        <div class="hero-caption-three position-relative z-3">
+                            <h4 class="title wow fadeInUp" data-wow-delay="0.0s">
+                                Plan tours to dream locations in just a click!
+                            </h4>
+                            <p class="pera wow fadeInUp" data-wow-delay="0.1s">
+                                Travel is a transformative and enriching experience that
+                                allows individuals to explore new destinations, cultures, and
+                                landscapes
+                            </p>
+                        </div>
+                        <div class="hero-footer position-relative z-3 wow fadeInUp" data-wow-delay="0.3s">
+                            <div class="all-user">
+                                <div class="happy-user">
+                                    <img src="assets/images/hero/user-1.jpeg" alt="travel">
+                                </div>
+                                <div class="happy-user">
+                                    <img src="assets/images/hero/user-2.png" alt="travel">
+                                </div>
+                                <div class="happy-user">
+                                    <img src="assets/images/hero/user-3.png" alt="travel">
+                                </div>
+                                <div class="happy-user">
+                                    <img src="assets/images/hero/user-4.jpeg" alt="travel">
+                                </div>
+                                <div class="happy-user-count">
+                                    <p class="user-count">5k+</p>
+                                </div>
+                                <p class="pera">Happy Customer</p>
+                                <span class="wave-emoji">
+                                    <img src="assets/images/icon/hand.png" alt="travel">
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End-of Hero-->
+
+        <!-- Plan area S t a r t -->
+        <section class="plan-area-three">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="plan-section-three plan-shadow">
+                            <div class="choose-plan-nav package-area">
+
+                          
+                                  <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title mx-464 mx-auto text-center">
+                            <span class="highlights">Popular Packages</span>
+                            <h4 class="title">
+                                Most Favorite Tour Place in Kerala
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <!-- Tab Buttons -->
+                        <ul class="nav nav-pills package-pills" id="pills-tab" role="tablist">
+                            <li class="nav-item package-item" role="presentation">
+                                <button class="nav-link package-nav active" id="pills-london-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-london" role="tab" aria-controls="pills-london" aria-selected="true">
+                                    Wayanad
+                                </button>
+                            </li>
+                            <li class="nav-item package-item" role="presentation">
+                                <button class="nav-link package-nav" id="pills-bangkok-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-bangkok" role="tab" aria-controls="pills-bangkok"
+                                    aria-selected="false">
+                                    Kanniyakumari
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link package-nav" id="pills-hongkong-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-hongkong" role="tab" aria-controls="pills-hongkong"
+                                    aria-selected="false">
+                                    Munnar
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link package-nav" id="pills-manchester-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-manchester" role="tab" aria-controls="pills-manchester"
+                                    aria-selected="false">
+                                    Alappuzha
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link package-nav" id="pills-dubai-tab" data-bs-toggle="pill"
+                                    data-bs-target="#pills-dubai" role="tab" aria-controls="pills-dubai" aria-selected="false">
+                                    Nelliampathi
+                                </button>
+                            </li>
+                        </ul>
+                        <!-- Tab contents -->
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-london" role="tabpanel"
+                                aria-labelledby="pills-london-tab">
+                                <div class="row g-4">
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/wayanad.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Wayanad Package-1</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Wayanad, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/Wayanad2.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Wayanad Package-2</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Wayanad, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/wayanad3.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Wayanad Package-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                <div class="name">Wayanad, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/wayanad4.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                   <a  href="" >Wayanad Package-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                     <div class="name">Wayanad, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-bangkok" role="tabpanel" aria-labelledby="pills-bangkok-tab">
+                                <div class="row g-4">
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/package-5.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Kanniyakumari Packege-1</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Kanniyakumari, Tamiladu</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/kanyakumari.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>  
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                     <a  href="" >Kanniyakumari Packege-2</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                   <div class="name">Kanniyakumari, Tamiladu</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/kanyakumari2.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Kanniyakumari Packege-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Kanniyakumari, Tamiladu</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/kanyakumari3.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                   <a  href="" >Kanniyakumari Packege-4</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                   <div class="name">Kanniyakumari, Tamiladu</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-hongkong" role="tabpanel" aria-labelledby="pills-hongkong-tab">
+                                <div class="row g-4">
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/munnar.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Munnar Packege-1</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                       <div class="name">Munnar, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/munnar2.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Munnar Packege-2</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                       <div class="name">Munnar, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/munnar3.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Munnar Packege-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                      <div class="name">Munnar, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/munnar4.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Munnar Packege-4</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                   <div class="name">Munnar, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-manchester" role="tabpanel"
+                                aria-labelledby="pills-manchester-tab">
+                                <div class="row g-4">
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/Alappuzha1.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Alappuzha Packege-1</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Alappuzha, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/Alappuzha2.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                  <a  href="" >Alappuzha Packege-2</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                  <div class="name">Alappuzha, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/Alappuzha3.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                   <a  href="" >Alappuzha Packege-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                   <div class="name">Alappuzha, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/package-16.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                    <a  href="" >Alappuzha Packege-4</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                 <div class="name">Alappuzha, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-dubai" role="tabpanel" aria-labelledby="pills-dubai-tab">
+                                <div class="row g-4">
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/package-17.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                     <a  href="" >Nelliampathi Packege-1</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Bangkok, Thailand</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/package-18.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                     <a  href="" >Nelliampathi Packege-2</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Nelliampathi, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/Nelliampathi.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                      <a  href="" >Nelliampathi Packege-3</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                     <div class="name">Nelliampathi, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-3 col-lg-4 col-sm-6">
+                                        <div class="package-card h-calc">
+                                            <div class="package-img imgEffect4">
+                                                <a  href="" >
+                                                    <img src="assets/images/package/package-20.jpg" alt="travel">
+                                                </a>
+                                                <div class="image-badge">
+                                                    <p class="pera">Featured</p>
+                                                </div>
+                                            </div>
+                                            <div class="package-content">
+                                                <h4 class="area-name">
+                                                      <a  href="" >Nelliampathi Packege-4</a>
+                                                </h4>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <div class="name">Nelliampathi, Kerala</div>
+                                                </div>
+                                                <div class="packages-person">
+                                                    <div class="count">
+                                                        <i class="ri-time-line"></i>
+                                                        <p class="pera">3 Days 2 Night</p>
+                                                    </div>
+                                                    <div class="count">
+                                                        <i class="ri-user-line"></i>
+                                                        <p class="pera">2 Person</p>
+                                                    </div>
+                                                </div>
+                                                <div class="price-review">
+                                                    <div class="d-flex gap-10">
+                                                        <p class="light-pera">From</p>
+                                                        <p class="pera">₹8000</p>
+                                                    </div>
+                                                    <div class="rating">
+                                                        <i class="ri-star-s-fill"></i>
+                                                        <p class="pera">4.7 (20 Reviews)</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <div class="section-button d-inline-block">
+                            <a href=" ">
+                                <div class="btn-primary-icon-sm">
+                                    <p class="pera">View All Tour</p>
+                                    <i class="ri-arrow-right-up-line"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                             
+                          
+                           
+                               
+                                
+                                <!-- / End-of Search Contents -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End-of Plan-->
+
+<br><br><br><br>
+
+        <!-- Special area S t a r t -->
+        <section class="special-area bottom-padding">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title mx-430 mx-auto text-center">
+                            <span class="highlights fancy-font font-400">special offers</span>
+                            <h4 class="title">
+                                Our Big Offers to Inspire You
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6 col-md-6">
+                        <a  href="" class="offer-banner imgEffect4 wow fadeInLeft" data-wow-delay="0.0s">
+                            <img src="assets/images/gallery/offercard-1.jpg" alt="travel">
+                            <div class="offer-content">
+                                <p class="highlights-text">Save up to</p>
+                                <h4 class="title">50%</h4>
+                                <p class="pera">Let’s Explore Kerala</p>
+                                <div class="location">
+                                    <i class="ri-map-pin-line"></i>
+                                    <p class="name">Bangkok, Thailand</p>
+                                </div>
+                                <div class="btn-secondary-sm radius-30"> Booking Now </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <a  href="" class="offer-banner imgEffect4 wow fadeInRight" data-wow-delay="0.0s">
+                            <img src="assets/images/gallery/offercard-2.jpg" alt="travel">
+                            <div class="offer-content-two">
+                                <h4 class="title">Nearby Hotel</h4>
+                                <p class="pera">
+                                    Up to <span class="highlights-text">50%</span> Off
+                                </p>
+                                <div class="location">
+                                    <i class="ri-map-pin-line"></i>
+                                    <p class="name">Kerala</p>
+                                </div>
+                                <div class="btn-secondary-sm radius-30"> Booking Now </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End-of special-->
+
+  
+        <!--/ End-of trip-->
+
+        <!-- About Us area S t a r t -->
+        <section class="about-area">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-xl-5 col-lg-6">
+                        <div class="section-title mx-430 mb-30 w-md-100">
+                            <span class="highlights fancy-font font-400">About Us</span>
+                            <h4 class="title">
+                                Get The Best Travel Experience With Us
+                            </h4>
+                            <p class="pera">
+                                Travel is a transformative and enriching experience that
+                                allows individuals to explore new destinations, cultures, and
+                                landscapes. It is a fundamental human activity that has been
+                                practiced for centuries and continues to be a source of joy,
+                                learning, and personal growth.
+                            </p>
+                            <p class="pera">
+                                Travel is a transformative and enriching experience that
+                                allows individuals to explore new destinations, cultures.
+                            </p>
+                            <div class="section-button mt-27 d-inline-block">
+                                <a  href=""  class="btn-primary-icon-sm radius-20">
+                                    <p class="pera mt-0">Learn More</p>
+                                    <i class="ri-arrow-right-up-line"></i>
+                                </a>
+                            </div>
+                            <div class="about-imp-link mt-40">
+                                <div class="icon">
+                                    <i class="ri-user-line"></i>
+                                </div>
+                                <div class="content">
+                                    <p class="pera font-16">
+                                        <span class="font-700">2,500</span> People Booked Tomorrow
+                                        Land Event in the Last 24 hours
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-7 col-lg-6">
+                        <div class="about-count-section about-count-before-bg">
+                            <div class="banner">
+                                <img src="assets/images/gallery/about-banner-three.png" alt="travel">
+                            </div>
+                            <div class="all-count-list">
+                                <div class="details">
+                                    <h4 class="count">150k</h4>
+                                    <p class="pera">Happy Traveler</p>
+                                </div>
+                                <div class="divider"></div>
+                                <div class="details">
+                                    <h4 class="count">95.7%</h4>
+                                    <p class="pera">Satisfaction Rate</p>
+                                </div>
+                                <div class="divider"></div>
+                                <div class="details">
+                                    <h4 class="count">5000+</h4>
+                                    <p class="pera">Tour Completed</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End-of About US-->
+
+        <!-- Feature S t a r t -->
+        <section class="feature-area feature-area-bg section-padding2">
+            <div class="container">
+                <div class="row justify-content-center position-relative z-10">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title mx-464 mx-auto text-center">
+                            <span class="highlights fancy-font font-400">Features Tour</span>
+                            <h4 class="title">
+                                Most Favorite Tour Place in Kerala
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 position-relative z-10">
+                    <div class="swiper favSwiper-active">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-4.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Kerala</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-3.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-2.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-10.jpg" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-4.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-3.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-2.png" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="package-card">
+                                    <div class="package-img imgEffect4">
+                                        <a  href="" >
+                                            <img src="assets/images/package/package-10.jpg" alt="travel">
+                                        </a>
+                                        <div class="image-badge">
+                                            <p class="pera">Featured</p>
+                                        </div>
+                                        <div class="fav-badge">
+                                            <i class="ri-heart-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div class="package-content">
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <div class="name">Bangkok, Thailand</div>
+                                        </div>
+                                        <h4 class="area-name">
+                                            <a  href="" >Kerala</a>
+                                        </h4>
+                                        <div class="packages-person mb-16">
+                                            <div class="count">
+                                                <i class="ri-time-line"></i>
+                                                <p class="pera">3 Days 2 Night</p>
+                                            </div>
+                                            <div class="count">
+                                                <i class="ri-user-line"></i>
+                                                <p class="pera">2 Person</p>
+                                            </div>
+                                        </div>
+                                        <div class="price-review mb-0">
+                                            <div class="d-flex gap-10">
+                                                <p class="light-pera">From</p>
+                                                <p class="pera">₹8000</p>
+                                            </div>
+                                            <div class="rating">
+                                                <i class="ri-star-s-fill"></i>
+                                                <p class="pera">4.7 (20 Reviews)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next">
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+                        <div class="swiper-button-prev">
+                            <i class="ri-arrow-left-s-line"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="row position-relative z-10">
+                    <div class="col-12 text-center">
+                        <div class="section-button d-inline-block">
+                            <a href=" ">
+                                <div class="btn-primary-icon-sm border-radius-20">
+                                    <p class="pera">View All Tour</p>
+                                    <i class="ri-arrow-right-up-line"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End of Feature -->
+
+        <!-- Destination area S t a r t -->
+        <section class="destination-area destination-bg-before">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title text-center mx-464 mx-auto position-relative">
+                            <span class="highlights">Destination List</span>
+                            <h4 class="title">
+                                Explore The Beautiful Places Around Kerala
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-xl-4 col-lg-7 col-md-7">
+                        <a  href=""  class="destination-banner">
+                            <img src="assets/images/destination/destination-01.png" alt="travel">
+                            <div class="destination-content">
+                                <div class="ratting-badge">
+                                    <i class="ri-star-s-fill"></i>
+                                    <span>4.5</span>
+                                </div>
+                                <div class="destination-info">
+                                    <div class="destination-name">
+                                        <p class="pera">Kerala</p>
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <p class="name">Kerala</p>
+                                        </div>
+                                    </div>
+                                    <div class="button-section">
+                                        <div class="arrow-btn">
+                                            <i  class="ri-arrow-right-line"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-xl-4 col-lg-7 col-md-7">
+                        <a  href=""  class="destination-banner">
+                            <img src="assets/images/destination/destination-1.png" alt="travel">
+                            <div class="destination-content">
+                                <div class="ratting-badge">
+                                    <i class="ri-star-s-fill"></i>
+                                    <span>4.5</span>
+                                </div>
+                                <div class="destination-info">
+                                    <div class="destination-name">
+                                        <p class="pera">Kerala</p>
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <p class="name">Kerala</p>
+                                        </div>
+                                    </div>
+                                    <div class="button-section">
+                                        <div class="arrow-btn">
+                                            <i  class="ri-arrow-right-line"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-xl-4 col-lg-7 col-md-7">
+                        <a  href=""  class="destination-banner">
+                            <img src="assets/images/destination/destination-001.jpg" alt="travel">
+                            <div class="destination-content">
+                                <div class="ratting-badge">
+                                    <i class="ri-star-s-fill"></i>
+                                    <span>4.5</span>
+                                </div>
+                                <div class="destination-info">
+                                    <div class="destination-name">
+                                        <p class="pera">Kerala</p>
+                                        <div class="location">
+                                            <i class="ri-map-pin-line"></i>
+                                            <p class="name">Kerala</p>
+                                        </div>
+                                    </div>
+                                    <div class="button-section">
+                                        <div class="arrow-btn">
+                                            <i  class="ri-arrow-right-line"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="destination-gallery">
+                        <div class="row g-4">
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <a  href=""  class="destination-banner">
+                                    <img src="assets/images/destination/destination-3.png" alt="travel">
+                                    <div class="destination-content">
+                                        <div class="ratting-badge">
+                                            <i class="ri-star-s-fill"></i>
+                                            <span>4.5</span>
+                                        </div>
+                                        <div class="destination-info">
+                                            <div class="destination-name">
+                                                <p class="pera">Kerala</p>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <p class="name">Kerala View</p>
+                                                </div>
+                                            </div>
+                                            <div class="button-section">
+                                                <div class="arrow-btn">
+                                                    <i  class="ri-arrow-right-line"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <a  href=""  class="destination-banner">
+                                    <img src="assets/images/destination/destination-4.png" alt="travel">
+                                    <div class="destination-content">
+                                        <div class="ratting-badge">
+                                            <i class="ri-star-s-fill"></i>
+                                            <span>4.5</span>
+                                        </div>
+                                        <div class="destination-info">
+                                            <div class="destination-name">
+                                                <p class="pera">Kerala</p>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <p class="name">Kerala View</p>
+                                                </div>
+                                            </div>
+                                            <div class="button-section">
+                                                <div class="arrow-btn">
+                                                    <i  class="ri-arrow-right-line"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <a  href=""  class="destination-banner">
+                                        <img src="assets/images/destination/destination-5.png" alt="travel">
+                                    <div class="destination-content">
+                                        <div class="ratting-badge">
+                                            <i class="ri-star-s-fill"></i>
+                                            <span>4.5</span>
+                                        </div>
+                                        <div class="destination-info">
+                                            <div class="destination-name">
+                                                <p class="pera">Kerala</p>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <p class="name">Kerala View</p>
+                                                </div>
+                                            </div>
+                                            <div class="button-section">
+                                                <div class="arrow-btn">
+                                                    <i  class="ri-arrow-right-line"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <a  href=""  class="destination-banner">
+                                        <img src="assets/images/destination/destination-02.png" alt="travel">
+                                    <div class="destination-content">
+                                        <div class="ratting-badge">
+                                            <i class="ri-star-s-fill"></i>
+                                            <span>4.5</span>
+                                        </div>
+                                        <div class="destination-info">
+                                            <div class="destination-name">
+                                                <p class="pera">Kerala</p>
+                                                <div class="location">
+                                                    <i class="ri-map-pin-line"></i>
+                                                    <p class="name">Kerala View</p>
+                                                </div>
+                                            </div>
+                                            <div class="button-section">
+                                                <div class="arrow-btn">
+                                                    <i  class="ri-arrow-right-line"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- shape -->
+            <div class="shape">
+                <img src="assets/images/icon/shape.png" alt="travel">
+            </div>
+        </section>
+        <!--/ End-of Destination -->
+        
+        <!-- Explore S t a r t -->
+        <section class="explore-area section-padding2">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title text-center mx-430 mx-auto position-relative mb-60">
+                            <span class="highlights">Explore The Word</span>
+                            <h4 class="title">
+                                Our Best Offer Package For You
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-xl-5 col-lg-5 col-md-6">
+                        <div class="all-explore" id="v-pills-tab-three" role="tablist" aria-orientation="vertical">
+                            <div class="explore-btn active" id="pills-explore-one-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-one" role="tab" aria-controls="pills-explore-one"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-1.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Fishing & Swimming</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-two-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-two" role="tab" aria-controls="pills-explore-two"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-2.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Music & Relaxing</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-three-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-three" role="tab" aria-controls="pills-explore-three"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-3.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Trailers & Sports</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-four-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-four" role="tab" aria-controls="pills-explore-four"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-4.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Mountain & Hill Hiking</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-five-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-five" role="tab" aria-controls="pills-explore-five"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-5.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Paragliding Tours</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-six-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-six" role="tab" aria-controls="pills-explore-six"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-1.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Music & Relaxing</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-seven-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-seven" role="tab" aria-controls="pills-explore-seven"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-2.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Mountain & Hill Hiking</h4>
+                                </div>
+                            </div>
+                            <div class="explore-btn" id="pills-explore-eight-tab" data-bs-toggle="pill"
+                                data-bs-target="#pills-explore-eight" role="tab" aria-controls="pills-explore-eight"
+                                aria-selected="true">
+                                <div class="d-flex gap-16 align-items-center">
+                                    <div class="explore-icon">
+                                        <img src="assets/images/icon/explore-1.svg" alt="travel">
+                                    </div>
+                                    <h4 class="name">Fishing & Swimming</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-7 col-lg-7 col-md-6">
+                        <div class="tab-content" id="v-pills-tabContent-three">
+                            <div class="tab-pane fade show active" id="pills-explore-one" role="tabpanel"
+                                aria-labelledby="pills-explore-one">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/about.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-two" role="tabpanel"
+                                aria-labelledby="pills-explore-two">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/music.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-three" role="tabpanel"
+                                aria-labelledby="pills-explore-three">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/sports.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-four" role="tabpanel"
+                                aria-labelledby="pills-explore-four">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/hiking.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-five" role="tabpanel"
+                                aria-labelledby="pills-explore-five">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/paragliding.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-six" role="tabpanel"
+                                aria-labelledby="pills-explore-six">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/music.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-seven" role="tabpanel"
+                                aria-labelledby="pills-explore-seven">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/hiking.png" alt="travel">
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-explore-eight" role="tabpanel"
+                                aria-labelledby="pills-explore-eight">
+                                <div class="explore-conntent">
+                                    <h4 class="title">Trailers & Sports</h4>
+                                    <p class="pera">
+                                        Lorem ipsum dolor sit amet consectetur. Nullam amet at sed
+                                        dui tellus tempor pretium tincidunt. Id amet sit viverra
+                                        dolor consectetur elementum. Non at volutpat aliquam ac ac
+                                        at amet. Ut semper semper sit aliquam penatibus dolor
+                                        tortor nisl.
+                                    </p>
+                                    <ul class="expect-list">
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci. Non sit
+                                            lorem dolor placerat faucibus.
+                                        </li>
+                                        <li class="list">
+                                            Lorem ipsum dolor sit amet consectetur. Platea urna
+                                            hendrerit dui eget velit sollicitudin orci.
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="explore-banner">
+                                    <img src="assets/images/gallery/about.png" alt="travel">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End of Explore -->
+
+        <!-- Testimonial S t a r t -->
+        <section class="testimonial-area-three position-relative section-bg-before-two top-padding">
+            <div class="container">
+                <div class="row justify-content-center position-relative">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title mx-430 mx-auto text-center">
+                            <span class="highlights fancy-font font-400">Testimonial</span>
+                            <h4 class="title">
+                                What People Have Said About Our Service
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 align-items-center">
+                    <div class="col-xl-6 col-lg-6 col-md-6">
+                        <div class="swiper testimonialThree-active">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide testimonial-card">
+                                    <div class="testimonial-header">
+                                        <div class="user-img">
+                                            <img src="assets/images/testimonial/testimonial-1.jpeg" alt="travel">
+                                        </div>
+                                        <div class="user-info">
+                                            <p class="name">David Malan</p>
+                                            <p class="designation">Traveler</p>
+                                        </div>
+                                    </div>
+                                    <div class="rattings">
+                                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i>
+                                    </div>
+                                    <div class="testimonial-body">
+                                        <p class="pera line-clamp-3">
+                                            Lorem ipsum dolor sit amet consectetur. Et amet nulla in
+                                            adipiscing. Donec tincidunt dui vel adipiscing sit
+                                            turpis neque at cursus. Dignissim scelerisque mattis
+                                            ultricies vitae.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial-footer">
+                                        <div class="logo">
+                                            <img src="assets/images/logo/logo.png" alt="travel" class="changeLogo">
+                                        </div>
+                                        <p class="date">Jan 20, 2025</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide testimonial-card">
+                                    <div class="testimonial-header">
+                                        <div class="user-img">
+                                            <img src="assets/images/testimonial/testimonial-1.jpeg" alt="travel">
+                                        </div>
+                                        <div class="user-info">
+                                            <p class="name">David Malan</p>
+                                            <p class="designation">Traveler</p>
+                                        </div>
+                                    </div>
+                                    <div class="rattings">
+                                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i>
+                                    </div>
+                                    <div class="testimonial-body">
+                                        <p class="pera line-clamp-3">
+                                            Lorem ipsum dolor sit amet consectetur. Et amet nulla in
+                                            adipiscing. Donec tincidunt dui vel adipiscing sit
+                                            turpis neque at cursus. Dignissim scelerisque mattis
+                                            ultricies vitae.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial-footer">
+                                        <div class="logo">
+                                            <img src="assets/images/logo/logo.png" alt="travel" class="changeLogo">
+                                        </div>
+                                        <p class="date">Jan 20, 2025</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide testimonial-card">
+                                    <div class="testimonial-header">
+                                        <div class="user-img">
+                                            <img src="assets/images/testimonial/testimonial-1.jpeg" alt="travel">
+                                        </div>
+                                        <div class="user-info">
+                                            <p class="name">David Malan</p>
+                                            <p class="designation">Traveler</p>
+                                        </div>
+                                    </div>
+                                    <div class="rattings">
+                                        <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                            class="ri-star-fill"></i>
+                                    </div>
+                                    <div class="testimonial-body">
+                                        <p class="pera line-clamp-3">
+                                            Lorem ipsum dolor sit amet consectetur. Et amet nulla in
+                                            adipiscing. Donec tincidunt dui vel adipiscing sit
+                                            turpis neque at cursus. Dignissim scelerisque mattis
+                                            ultricies vitae.
+                                        </p>
+                                    </div>
+                                    <div class="testimonial-footer">
+                                        <div class="logo">
+                                            <img src="assets/images/logo/logo.png" alt="travel" class="changeLogo">
+                                        </div>
+                                        <p class="date">Jan 20, 2025</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-6 col-md-6">
+                        <div class="hero-banner imgEffect2 o-hidden radius-20">
+                            <img src="assets/images/hero/testimonial-three-banner.png" alt="travel">
+                            <!-- shape 01 -->
+                            <div class="shape">
+                                <img src="assets/images/icon/feature-shape.png" alt="travel">
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=Cn4G2lZ_g2I" data-fancybox="video-gallery" class="wow bounceIn" data-wow-delay=".2s">
+                                <div class="video-player">
+                                    <i class="ri-play-fill"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- / End Slider -->
+                </div>
+            </div>
+            <div class="shape-testimonial">
+                <img src="assets/images/icon/graphic.png" alt="travel">
+            </div>
+        </section>
+        <!--/ End of Testimonial -->
+
+        <!-- Brand S t a r t -->
+        <div class="brand-area">
+            <div class="container">
+                <div class="swiper brandSwiper-active">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-1.jpeg" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-2.jpg" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-3.jpg" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-4.png" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-5.png" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-1.jpeg" alt="travel">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="assets/images/brand/brand-2.jpg" alt="travel">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--/ End of Brand -->
+
+        <!-- News S t a r t -->
+        <section class="news-area section-padding2">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="section-title text-center mx-605 mx-auto position-relative mb-60">
+                            <span class="highlights">News & Article</span>
+                            <h4 class="title">
+                                Latest News & Articles From The Blog Posts
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-xl-4 col-lg-4 col-sm-6">
+                        <article class="news-card-two">
+                            <figure class="news-banner-two imgEffect">
+                                <a  href="" ><img src="assets/images/news/news-4.png"
+                                        alt="travel"></a>
+                            </figure>
+                            <div class="news-content">
+                                <div class="heading">
+                                    <span class="heading-pera">Tour Guide</span>
+                                </div>
+                                <h4 class="title">
+                                    <a  href="" >The World is a Book and Those Who do not Travel Read
+                                        Only
+                                        One Page.</a>
+                                </h4>
+                                <div class="news-info">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="all-user">
+                                            <div class="happy-user">
+                                                <img src="assets/images/brand/brand-1.jpeg" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-2.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-3.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-4.jpeg" alt="travel">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="time">10 min read</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-xl-4 col-lg-4 col-sm-6">
+                        <article class="news-card-two">
+                            <figure class="news-banner-two imgEffect">
+                                <!-- <a  href="" ><img src="assets/images/news/news-5.png" alt="travel"></a> -->
+                            </figure>
+                            <div class="news-content">
+                                <div class="heading">
+                                    <span class="heading-pera">Tour Guide</span>
+                                </div>
+                                <h4 class="title">
+                                    <a  href="" >The World is a Book and Those Who do not Travel Read
+                                        Only
+                                        One Page.</a>
+                                </h4>
+                                <div class="news-info">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="all-user">
+                                            <div class="happy-user">
+                                                <img src="assets/images/brand/brand-1.jpeg" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-2.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-3.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-4.jpeg" alt="travel">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="time">10 min read</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-xl-4 col-lg-4 col-sm-6">
+                        <article class="news-card-two">
+                            <figure class="news-banner-two imgEffect">
+                                <a  href="" ><img src="assets/images/news/news-6.png"
+                                        alt="travel"></a>
+                            </figure>
+                            <div class="news-content">
+                                <div class="heading">
+                                    <span class="heading-pera">Tour Guide</span>
+                                </div>
+                                <h4 class="title">
+                                    <a  href="" >The World is a Book and Those Who do not Travel Read
+                                        Only
+                                        One Page.</a>
+                                </h4>
+                                <div class="news-info">
+                                    <div class="d-flex gap-10 align-items-center">
+                                        <div class="all-user">
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-1.jpeg" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-2.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-3.png" alt="travel">
+                                            </div>
+                                            <div class="happy-user">
+                                                <img src="assets/images/hero/user-4.jpeg" alt="travel">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <p class="time">10 min read</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="col-12 text-center">
+                    <div class="section-button d-inline-block">
+                        <a  href="" >
+                            <div class="btn-primary-icon-sm">
+                                <p class="pera">View All News</p>
+                                <i class="ri-arrow-right-up-line"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--/ End of News -->
+
+
+    </main>
+
+    <!-- Footer S t a r t -->
+    <footer>
+        <div class="footer-wrapper footer-bg">
+            <div class="container">
+                <div class="footer-area">
+                    <div class="row g-4">
+                        <div class="col-xl-3 col-lg-4 col-sm-6">
+                            <div class="single-footer-caption">
+                                <div class="footer-tittle">
+                                    <h4 class="title">Company</h4>
+                                    <ul class="listing">
+                                        <li class="single-lsit">
+                                            <a  href="" >About Us</a>
+                                        </li>
+                                        <li class="single-lsit">
+                                            <a  href="" >News</a>
+                                        </li>
+                                        <li class="single-lsit"><a  href="" >Faq</a></li>
+                                        <li class="single-lsit">
+                                            <a href="">Contact</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-sm-6">
+                            <div class="single-footer-caption">
+                                <div class="footer-tittle">
+                                    <h4 class="title">Explore</h4>
+                                    <ul class="listing">
+                                        <li class="single-lsit"><a  href="" >Faq</a></li>
+                                        <li class="single-lsit">
+                                            <a href=" ">Tour Listings</a>
+                                        </li>
+                                        <li class="single-lsit">
+                                            <a  href="" >Destination</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-sm-6">
+                            <div class="single-footer-caption">
+                                <div class="footer-tittle">
+                                    <h4 class="title">Quick Links</h4>
+                                    <ul class="listing">
+                                        <li class="single-lsit"><a href="">Home</a></li>
+                                        <li class="single-lsit">
+                                            <a  href="" >About Us</a>
+                                        </li>
+                                        <li class="single-lsit">
+                                            <a href="">Contact Us</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-sm-6">
+                            <div class="single-footer-caption">
+                                <div class="footer-tittle">
+                                    <h4 class="title">Contact</h4>
+                                    <ul class="listing">
+                                        <li class="single-lsit">
+                                            <a href="#" class="mb-20 d-block">Ernakulam,
+                                                Kerala</a>
+                                        </li>
+                                        <li class="single-lsit">
+                                            <a href="#">
+                                                <div class="d-flex gap-12">
+                                                    <i class="ri-phone-line"></i> (00) +888 123456 789
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="single-lsit">
+                                            <a href="#">
+                                                <div class="d-flex gap-12">
+                                                    <i class="ri-mail-line"></i> example@gmail.com
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+         
+            </div>
+            <!-- footer-bottom area -->
+            <div class="footer-bottom-area">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="d-flex justify-content-between gap-14 flex-wrap">
+                                <p class="pera">
+                                    © <span class="current-year">2025</span> All rights
+                                    reserved
+                                </p>
+                                <p class="pera">Powered by @BharathiTech</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!--/ End-of Footer -->
+
+    <!-- Scroll Up  -->
+    <div class="progressParent" id="back-top">
+        <svg class="backCircle svg-inner" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- Add an search-overlay element -->
+    <div class="search-overlay"></div>
+    <!-- jquery-->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap-5.3.0.min.js"></script>
+    <!-- Plugin -->
+    <script src="assets/js/plugin.js"></script>
+    <!-- Main js-->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
